@@ -162,9 +162,8 @@ The following files are **not** pushed to Git (some exceed GitHub's 100MB limit,
 
 This repo reflects my individual contribution to a group course project (see [My Contribution](#my-contribution-đoàn-minh-phúc) above), adapted for use in internship applications for Data Science / Machine Learning / Recommendation Systems roles.
 
-- GitHub: *(add your GitHub link here)*
-- LinkedIn: *(add your LinkedIn link here)*
-- Email: *(add your contact email here)*
+- GitHub: https://github.com/doanminhphuc2011-debug
+- Email: doanminhphuc2011@gmail.com
 
 ---
 *Group coursework project — H&M Personalized Fashion Recommendation, for academic/research purposes.*
