@@ -1,0 +1,30 @@
+# ==== Data (download separately, see README instructions) ====
+data/
+*.parquet
+*.csv
+
+# ==== Model checkpoints (too heavy for Git — host on Drive, see README) ====
+*.pth
+*.pt
+*.ckpt
+
+# Optuna study DBs are tiny (~100-150KB) and ARE committed under results/optuna/
+# so no blanket *.db exclusion here.
+
+# ==== Runtime logs / cache (final summary logs are kept in results/logs/) ====
+/logs/
+*.log
+!results/logs/*.log
+
+# ==== Python ====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+
+# ==== OS / IDE ====
+.DS_Store
+.vscode/
+.idea/

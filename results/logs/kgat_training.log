@@ -1,0 +1,357 @@
+2026-07-05 03:56:16,372 | INFO | ===== New run started at 2026-07-05T03:56:16.372745 =====
+2026-07-05 03:56:18,885 | INFO | Data loaded: n_users=253371, n_items=26745, train_rows=2760981, val_rows=69912, test_rows=54058
+2026-07-05 03:56:19,020 | INFO | Graph built: HeteroData(
+  user={ num_nodes=253371 },
+  item={ num_nodes=26745 },
+  product_type={
+    num_nodes=118,
+    uniques=Index(['Vest top', 'Underwear Tights', 'Leggings/Tights', 'Hair clip',
+       'Umbrella', 'Sweater', 'Bodysuit', 'Socks', 'Trousers', 'Bra',
+       ...
+       'Alice band', 'Marker pen', 'Bumbag', 'Waterbottle', 'Dog wear',
+       'Dog Wear', 'Eyeglasses', 'Wireless earphone case',
+       'Stain remover spray', 'Giftbox'],
+      dtype='object', length=118),
+  },
+  colour_group={
+    num_nodes=49,
+    uniques=Index(['White', 'Black', 'Greyish Beige', 'Light Orange', 'Grey', 'Dark Blue',
+       'Dark Grey', 'Beige', 'Light Beige', 'Yellowish Brown', 'Light Grey',
+       'Transparent', 'Dark Red', 'Dark Green', 'Red', 'Dark Orange',
+       'Greenish Khaki', 'Dark Pink', 'Gold', 'Blue', 'Dark Purple', 'Pink',
+       'Light Blue', 'Light Pink', 'Off White', 'Light Turquoise',
+       'Dark Beige', 'Other Red', 'Green', 'Light Yellow', 'Yellow', 'Silver',
+       'Other', 'Turquoise', 'Orange', 'Light Purple', 'Other Green',
+       'Other Pink', 'Purple', 'Other Orange', 'Dark Turquoise',
+       'Other Yellow', 'Light Green', 'Other Blue', 'Other Purple',
+       'Dark Yellow', 'Bronze/Copper', 'Light Red', 'Other Turquoise'],
+      dtype='object'),
+  },
+  department={
+    num_nodes=222,
+    uniques=Index(['Jersey Basic', 'Tights basic', 'Jersey', 'EQ & Special Collections',
+       'Other items', 'Men Sport Woven', 'Baby basics', 'Men Sport Bottoms',
+       'Clean Lingerie', 'Shopbasket Socks',
+       ...
+       'Kids Boy Outdoor', 'Accessories Other', 'Small Accessories Extended',
+       'AK Other', 'Young Boy Knitwear', 'Price Items', 'License',
+       'Kids Boy Exclusive', 'AK Tops Jersey & Woven', 'Blanks'],
+      dtype='object', length=222),
+  },
+  index={
+    num_nodes=10,
+    uniques=Index(['Ladieswear', 'Lingeries/Tights', 'Ladies Accessories', 'Sport',
+       'Baby Sizes 50-98', 'Menswear', 'Divided', 'Children Sizes 134-170',
+       'Children Sizes 92-140', 'Children Accessories, Swimwear'],
+      dtype='object'),
+  },
+  section={
+    num_nodes=54,
+    uniques=Index(['Womens Everyday Basics', 'Womens Nightwear, Socks & Tigh', 'Mama',
+       'Womens Small accessories', 'Men H&M Sport',
+       'Baby Essentials & Complements', 'Womens Lingerie', 'Mens Outerwear',
+       'Womens Big accessories', 'Womens Swimwear, beachwear',
+       'Divided Basics', 'Girls Underwear & Basics', 'Boys Underwear & Basics',
+       'Contemporary Casual', 'Divided Selected', 'Womens Everyday Collection',
+       'H&M+', 'Men Underwear', 'Ladies Denim', 'Men Accessories',
+       'Divided Collection', 'Young Boy', 'Divided Accessories', 'Men Shoes',
+       'Contemporary Smart', 'Womens Shoes', 'Men Other',
+       'Men Suits & Tailoring', 'Contemporary Street', 'Denim Men',
+       'Womens Jackets', 'Divided Projects', 'Womens Trend',
+       'Kids Accessories, Swimwear & D', 'Kids Boy',
+       'Divided Complements Other', 'Womens Tailoring', 'Ladies H&M Sport',
+       'Womens Premium', 'Womens Casual', 'Kids Sports', 'Kids Girl',
+       'Young Girl', 'Kids & Baby Shoes', 'Collaborations', 'Kids Outerwear',
+       'Divided Asia keys', 'Kids Local Relevance', 'Special Collections',
+       'Ladies Other', 'Men Edition', 'Baby Boy', 'Baby Girl', 'Men Project'],
+      dtype='object'),
+  },
+  garment_group={
+    num_nodes=21,
+    uniques=Index(['Jersey Basic', 'Socks and Tights', 'Jersey Fancy', 'Accessories',
+       'Under-, Nightwear', 'Outdoor', 'Swimwear', 'Trousers', 'Knitwear',
+       'Shorts', 'Trousers Denim', 'Shoes', 'Skirts', 'Shirts',
+       'Special Offers', 'Blouses', 'Dresses Ladies', 'Unknown', 'Dressed',
+       'Woven/Jersey/Knitted mix Baby', 'Dresses/Skirts girls'],
+      dtype='object'),
+  },
+  (item, has_product_type, product_type)={ edge_index=[2, 26745] },
+  (item, has_colour_group, colour_group)={ edge_index=[2, 26745] },
+  (item, has_department, department)={ edge_index=[2, 26745] },
+  (item, has_index, index)={ edge_index=[2, 26745] },
+  (item, has_section, section)={ edge_index=[2, 26745] },
+  (item, has_garment_group, garment_group)={ edge_index=[2, 26745] },
+  (user, buys, item)={ edge_index=[2, 2760981] },
+  (product_type, rev_has_product_type, item)={ edge_index=[2, 26745] },
+  (colour_group, rev_has_colour_group, item)={ edge_index=[2, 26745] },
+  (department, rev_has_department, item)={ edge_index=[2, 26745] },
+  (index, rev_has_index, item)={ edge_index=[2, 26745] },
+  (section, rev_has_section, item)={ edge_index=[2, 26745] },
+  (garment_group, rev_has_garment_group, item)={ edge_index=[2, 26745] },
+  (item, rev_buys, user)={ edge_index=[2, 2760981] }
+)
+2026-07-05 03:56:22,727 | INFO | ============================================================
+2026-07-05 03:56:22,728 | INFO | STARTING OPTUNA HYPERPARAMETER SEARCH (KGAT)
+2026-07-05 03:56:22,729 | INFO | ============================================================
+2026-07-05 03:56:25,587 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 04:01:52,037 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=149.5s | compute (GPU fwd+bwd)=175.6s
+2026-07-05 04:01:57,428 | INFO | Epoch 0: train_loss=0.3442 | val_loss=0.4944 | lr=9.16e-03 | time=331.8s
+2026-07-05 04:01:57,503 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 04:07:17,889 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=147.4s | compute (GPU fwd+bwd)=171.5s
+2026-07-05 04:07:23,167 | INFO | Epoch 1: train_loss=0.3039 | val_loss=0.5244 | lr=9.16e-03 | time=325.5s
+2026-07-05 04:07:23,185 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 04:12:42,490 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=146.7s | compute (GPU fwd+bwd)=171.1s
+2026-07-05 04:12:47,741 | INFO | Epoch 2: train_loss=0.2975 | val_loss=0.5304 | lr=9.16e-03 | time=324.3s
+2026-07-05 04:12:47,757 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 04:18:13,237 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=151.7s | compute (GPU fwd+bwd)=172.2s
+2026-07-05 04:18:18,704 | INFO | Epoch 3: train_loss=0.2968 | val_loss=0.5253 | lr=4.58e-03 | time=330.7s
+2026-07-05 04:18:18,720 | INFO |   -> val_loss không cải thiện (3/8)
+2026-07-05 04:23:46,775 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=153.7s | compute (GPU fwd+bwd)=172.7s
+2026-07-05 04:23:52,315 | INFO | Epoch 4: train_loss=0.2807 | val_loss=0.4984 | lr=4.58e-03 | time=333.3s
+2026-07-05 04:23:52,332 | INFO |   -> val_loss không cải thiện (4/8)
+2026-07-05 04:29:21,523 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=154.3s | compute (GPU fwd+bwd)=173.3s
+2026-07-05 04:29:27,060 | INFO | Epoch 5: train_loss=0.2796 | val_loss=0.4944 | lr=4.58e-03 | time=334.5s
+2026-07-05 04:29:27,076 | INFO |   -> val_loss không cải thiện (5/8)
+2026-07-05 04:34:59,854 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=157.7s | compute (GPU fwd+bwd)=173.5s
+2026-07-05 04:35:05,621 | INFO | Epoch 6: train_loss=0.2793 | val_loss=0.5029 | lr=2.29e-03 | time=338.3s
+2026-07-05 04:35:05,642 | INFO |   -> val_loss không cải thiện (6/8)
+2026-07-05 04:40:38,728 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=157.7s | compute (GPU fwd+bwd)=173.8s
+2026-07-05 04:40:44,414 | INFO | Epoch 7: train_loss=0.2690 | val_loss=0.4893 | lr=2.29e-03 | time=338.5s
+2026-07-05 04:40:44,507 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 7
+2026-07-05 04:40:44,835 | INFO | Loaded best checkpoint: epoch=7, val_loss=0.4893
+2026-07-05 04:40:45,984 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 04:44:08,744 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=104.0s | compute (GPU fwd+bwd)=98.1s
+2026-07-05 04:44:12,374 | INFO | Epoch 0: train_loss=0.3333 | val_loss=0.5416 | lr=6.41e-04 | time=206.4s
+2026-07-05 04:44:12,440 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 04:47:34,151 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=103.5s | compute (GPU fwd+bwd)=97.4s
+2026-07-05 04:47:37,660 | INFO | Epoch 1: train_loss=0.2155 | val_loss=0.5609 | lr=6.41e-04 | time=205.0s
+2026-07-05 04:47:37,676 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 04:50:58,558 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=103.0s | compute (GPU fwd+bwd)=97.0s
+2026-07-05 04:51:02,211 | INFO | Epoch 2: train_loss=0.1812 | val_loss=0.5473 | lr=6.41e-04 | time=204.3s
+2026-07-05 04:51:02,228 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 04:54:22,926 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=102.9s | compute (GPU fwd+bwd)=96.9s
+2026-07-05 04:54:26,497 | INFO | Epoch 3: train_loss=0.1569 | val_loss=0.5189 | lr=6.41e-04 | time=204.0s
+2026-07-05 04:54:26,585 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 3
+2026-07-05 04:57:47,302 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=103.1s | compute (GPU fwd+bwd)=96.7s
+2026-07-05 04:57:50,879 | INFO | Epoch 4: train_loss=0.1431 | val_loss=0.5222 | lr=6.41e-04 | time=204.0s
+2026-07-05 04:57:50,895 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 05:01:11,809 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=103.1s | compute (GPU fwd+bwd)=96.9s
+2026-07-05 05:01:15,317 | INFO | Epoch 5: train_loss=0.1339 | val_loss=0.5195 | lr=6.41e-04 | time=204.1s
+2026-07-05 05:01:15,334 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 05:04:36,557 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=103.5s | compute (GPU fwd+bwd)=96.8s
+2026-07-05 05:04:40,159 | INFO | Epoch 6: train_loss=0.1271 | val_loss=0.5035 | lr=6.41e-04 | time=204.6s
+2026-07-05 05:04:40,257 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 6
+2026-07-05 05:08:02,002 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=103.7s | compute (GPU fwd+bwd)=97.1s
+2026-07-05 05:08:05,619 | INFO | Epoch 7: train_loss=0.1215 | val_loss=0.5198 | lr=6.41e-04 | time=205.1s
+2026-07-05 05:08:05,637 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 05:08:05,968 | INFO | Loaded best checkpoint: epoch=6, val_loss=0.5035
+2026-07-05 05:08:06,935 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 05:15:37,745 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.5s | compute (GPU fwd+bwd)=318.0s
+2026-07-05 05:15:44,197 | INFO | Epoch 0: train_loss=0.4324 | val_loss=0.5252 | lr=1.24e-04 | time=457.3s
+2026-07-05 05:15:44,261 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 05:23:09,403 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=128.4s | compute (GPU fwd+bwd)=314.4s
+2026-07-05 05:23:15,908 | INFO | Epoch 1: train_loss=0.2858 | val_loss=0.5151 | lr=1.24e-04 | time=451.5s
+2026-07-05 05:23:16,016 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 1
+2026-07-05 05:30:42,214 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=128.9s | compute (GPU fwd+bwd)=314.8s
+2026-07-05 05:30:48,507 | INFO | Epoch 2: train_loss=0.2513 | val_loss=0.5175 | lr=1.24e-04 | time=452.2s
+2026-07-05 05:30:48,813 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 05:38:14,766 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.5s | compute (GPU fwd+bwd)=314.0s
+2026-07-05 05:38:21,203 | INFO | Epoch 3: train_loss=0.2311 | val_loss=0.5221 | lr=1.24e-04 | time=452.2s
+2026-07-05 05:38:21,229 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 05:45:48,741 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.2s | compute (GPU fwd+bwd)=314.8s
+2026-07-05 05:45:55,251 | INFO | Epoch 4: train_loss=0.2170 | val_loss=0.5324 | lr=6.18e-05 | time=453.8s
+2026-07-05 05:45:55,267 | INFO |   -> val_loss không cải thiện (3/8)
+2026-07-05 05:53:23,656 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.7s | compute (GPU fwd+bwd)=315.2s
+2026-07-05 05:53:31,092 | INFO | Epoch 5: train_loss=0.2058 | val_loss=0.5271 | lr=6.18e-05 | time=455.6s
+2026-07-05 05:53:31,110 | INFO |   -> val_loss không cải thiện (4/8)
+2026-07-05 06:00:59,077 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.1s | compute (GPU fwd+bwd)=315.4s
+2026-07-05 06:01:05,584 | INFO | Epoch 6: train_loss=0.2003 | val_loss=0.5282 | lr=6.18e-05 | time=454.2s
+2026-07-05 06:01:05,602 | INFO |   -> val_loss không cải thiện (5/8)
+2026-07-05 06:08:33,190 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.3s | compute (GPU fwd+bwd)=314.8s
+2026-07-05 06:08:39,709 | INFO | Epoch 7: train_loss=0.1949 | val_loss=0.5383 | lr=3.09e-05 | time=453.9s
+2026-07-05 06:08:39,725 | INFO |   -> val_loss không cải thiện (6/8)
+2026-07-05 06:08:40,017 | INFO | Loaded best checkpoint: epoch=1, val_loss=0.5151
+2026-07-05 06:08:41,277 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 06:17:21,775 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=127.4s | compute (GPU fwd+bwd)=391.8s
+2026-07-05 06:17:27,940 | INFO | Epoch 0: train_loss=0.3020 | val_loss=0.4952 | lr=3.26e-03 | time=526.7s
+2026-07-05 06:17:28,214 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 06:26:11,755 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.8s | compute (GPU fwd+bwd)=391.6s
+2026-07-05 06:26:17,757 | INFO | Epoch 1: train_loss=0.2850 | val_loss=0.4944 | lr=3.26e-03 | time=528.8s
+2026-07-05 06:26:18,143 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 1
+2026-07-05 06:35:02,528 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.9s | compute (GPU fwd+bwd)=392.0s
+2026-07-05 06:35:08,555 | INFO | Epoch 2: train_loss=0.2841 | val_loss=0.4932 | lr=3.26e-03 | time=529.3s
+2026-07-05 06:35:08,937 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 2
+2026-07-05 06:43:52,655 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.6s | compute (GPU fwd+bwd)=391.7s
+2026-07-05 06:43:58,762 | INFO | Epoch 3: train_loss=0.2836 | val_loss=0.4955 | lr=3.26e-03 | time=528.7s
+2026-07-05 06:43:58,783 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 06:52:42,456 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.3s | compute (GPU fwd+bwd)=391.9s
+2026-07-05 06:52:48,599 | INFO | Epoch 4: train_loss=0.2836 | val_loss=0.4889 | lr=3.26e-03 | time=528.7s
+2026-07-05 06:52:48,977 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 4
+2026-07-05 07:01:32,379 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.0s | compute (GPU fwd+bwd)=391.9s
+2026-07-05 07:01:38,423 | INFO | Epoch 5: train_loss=0.2832 | val_loss=0.4779 | lr=3.26e-03 | time=528.4s
+2026-07-05 07:01:38,808 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 5
+2026-07-05 07:10:22,204 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.2s | compute (GPU fwd+bwd)=391.8s
+2026-07-05 07:10:28,397 | INFO | Epoch 6: train_loss=0.2826 | val_loss=0.4737 | lr=3.26e-03 | time=528.5s
+2026-07-05 07:10:28,775 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 6
+2026-07-05 07:19:12,913 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.6s | compute (GPU fwd+bwd)=392.1s
+2026-07-05 07:19:18,981 | INFO | Epoch 7: train_loss=0.2827 | val_loss=0.4949 | lr=3.26e-03 | time=529.1s
+2026-07-05 07:19:18,997 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 07:19:20,265 | INFO | Loaded best checkpoint: epoch=6, val_loss=0.4737
+2026-07-05 07:19:22,487 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 07:26:55,430 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=131.4s | compute (GPU fwd+bwd)=319.3s
+2026-07-05 07:27:02,053 | INFO | Epoch 0: train_loss=0.4161 | val_loss=0.4880 | lr=1.30e-04 | time=459.6s
+2026-07-05 07:27:02,139 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 07:34:34,193 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=131.8s | compute (GPU fwd+bwd)=317.7s
+2026-07-05 07:34:40,727 | INFO | Epoch 1: train_loss=0.3080 | val_loss=0.4910 | lr=1.30e-04 | time=458.4s
+2026-07-05 07:34:40,743 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 07:42:20,965 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.4s | compute (GPU fwd+bwd)=320.1s
+2026-07-05 07:42:27,646 | INFO | Epoch 2: train_loss=0.2930 | val_loss=0.4950 | lr=1.30e-04 | time=466.6s
+2026-07-05 07:42:27,662 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 07:50:05,721 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=136.4s | compute (GPU fwd+bwd)=319.0s
+2026-07-05 07:50:12,401 | INFO | Epoch 3: train_loss=0.2890 | val_loss=0.4977 | lr=6.52e-05 | time=464.5s
+2026-07-05 07:50:12,417 | INFO |   -> val_loss không cải thiện (3/8)
+2026-07-05 07:57:51,945 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.5s | compute (GPU fwd+bwd)=319.3s
+2026-07-05 07:57:58,656 | INFO | Epoch 4: train_loss=0.2854 | val_loss=0.4916 | lr=6.52e-05 | time=466.0s
+2026-07-05 07:57:58,672 | INFO |   -> val_loss không cải thiện (4/8)
+2026-07-05 08:05:38,680 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.7s | compute (GPU fwd+bwd)=319.6s
+2026-07-05 08:05:45,499 | INFO | Epoch 5: train_loss=0.2838 | val_loss=0.4928 | lr=6.52e-05 | time=466.6s
+2026-07-05 08:05:45,515 | INFO |   -> val_loss không cải thiện (5/8)
+2026-07-05 08:13:24,988 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.6s | compute (GPU fwd+bwd)=319.1s
+2026-07-05 08:13:31,808 | INFO | Epoch 6: train_loss=0.2840 | val_loss=0.4932 | lr=3.26e-05 | time=466.0s
+2026-07-05 08:13:31,826 | INFO |   -> val_loss không cải thiện (6/8)
+2026-07-05 08:21:11,276 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.6s | compute (GPU fwd+bwd)=319.1s
+2026-07-05 08:21:18,020 | INFO | Epoch 7: train_loss=0.2820 | val_loss=0.4904 | lr=3.26e-05 | time=465.9s
+2026-07-05 08:21:18,040 | INFO |   -> val_loss không cải thiện (7/8)
+2026-07-05 08:21:18,358 | INFO | Loaded best checkpoint: epoch=0, val_loss=0.4880
+2026-07-05 08:21:19,337 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 08:30:01,066 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=189.4s | compute (GPU fwd+bwd)=329.8s
+2026-07-05 08:30:09,102 | INFO | Epoch 0: train_loss=0.2053 | val_loss=0.5886 | lr=5.61e-03 | time=529.8s
+2026-07-05 08:30:09,167 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 08:38:45,577 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=186.5s | compute (GPU fwd+bwd)=327.3s
+2026-07-05 08:38:53,511 | INFO | Epoch 1: train_loss=0.1613 | val_loss=0.6010 | lr=5.61e-03 | time=524.2s
+2026-07-05 08:38:53,537 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 08:47:25,408 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=183.7s | compute (GPU fwd+bwd)=325.4s
+2026-07-05 08:47:33,382 | INFO | Epoch 2: train_loss=0.1549 | val_loss=0.5988 | lr=5.61e-03 | time=519.6s
+2026-07-05 08:47:34,136 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 08:55:31,600 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=132.6s | compute (GPU fwd+bwd)=342.5s
+2026-07-05 08:55:38,134 | INFO | Epoch 0: train_loss=0.2460 | val_loss=0.5033 | lr=5.54e-04 | time=484.0s
+2026-07-05 08:55:38,285 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 09:03:30,619 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.4s | compute (GPU fwd+bwd)=339.3s
+2026-07-05 09:03:37,206 | INFO | Epoch 1: train_loss=0.1788 | val_loss=0.5038 | lr=5.54e-04 | time=478.5s
+2026-07-05 09:03:37,221 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 09:11:27,771 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.6s | compute (GPU fwd+bwd)=338.2s
+2026-07-05 09:11:34,511 | INFO | Epoch 2: train_loss=0.1576 | val_loss=0.5105 | lr=5.54e-04 | time=476.7s
+2026-07-05 09:11:34,527 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 09:19:34,381 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=135.3s | compute (GPU fwd+bwd)=341.6s
+2026-07-05 09:19:41,307 | INFO | Epoch 3: train_loss=0.1517 | val_loss=0.4982 | lr=5.54e-04 | time=486.2s
+2026-07-05 09:19:41,515 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 3
+2026-07-05 09:27:45,925 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=138.0s | compute (GPU fwd+bwd)=343.4s
+2026-07-05 09:27:52,781 | INFO | Epoch 4: train_loss=0.1487 | val_loss=0.4926 | lr=5.54e-04 | time=490.7s
+2026-07-05 09:27:52,987 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 4
+2026-07-05 09:35:46,164 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=131.0s | compute (GPU fwd+bwd)=339.4s
+2026-07-05 09:35:52,786 | INFO | Epoch 5: train_loss=0.1462 | val_loss=0.5071 | lr=5.54e-04 | time=479.3s
+2026-07-05 09:35:52,802 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 09:43:45,806 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=130.8s | compute (GPU fwd+bwd)=339.5s
+2026-07-05 09:43:52,498 | INFO | Epoch 6: train_loss=0.1444 | val_loss=0.4979 | lr=5.54e-04 | time=479.2s
+2026-07-05 09:43:52,515 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 09:51:44,169 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=129.9s | compute (GPU fwd+bwd)=338.9s
+2026-07-05 09:51:50,720 | INFO | Epoch 7: train_loss=0.1432 | val_loss=0.5076 | lr=2.77e-04 | time=477.7s
+2026-07-05 09:51:50,750 | INFO |   -> val_loss không cải thiện (3/8)
+2026-07-05 09:51:51,396 | INFO | Loaded best checkpoint: epoch=4, val_loss=0.4926
+2026-07-05 09:51:53,143 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 10:02:03,727 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=136.0s | compute (GPU fwd+bwd)=472.3s
+2026-07-05 10:02:10,626 | INFO | Epoch 0: train_loss=0.2336 | val_loss=0.5075 | lr=5.20e-04 | time=617.5s
+2026-07-05 10:02:10,895 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 10:12:24,603 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=138.5s | compute (GPU fwd+bwd)=472.0s
+2026-07-05 10:12:31,594 | INFO | Epoch 1: train_loss=0.1783 | val_loss=0.4903 | lr=5.20e-04 | time=619.9s
+2026-07-05 10:12:31,971 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 1
+2026-07-05 10:22:47,375 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=139.1s | compute (GPU fwd+bwd)=472.8s
+2026-07-05 10:22:54,499 | INFO | Epoch 2: train_loss=0.1634 | val_loss=0.4701 | lr=5.20e-04 | time=621.4s
+2026-07-05 10:22:54,875 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 2
+2026-07-05 10:33:12,196 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=140.0s | compute (GPU fwd+bwd)=473.8s
+2026-07-05 10:33:19,162 | INFO | Epoch 3: train_loss=0.1588 | val_loss=0.4816 | lr=5.20e-04 | time=623.2s
+2026-07-05 10:33:19,179 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 10:43:27,295 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=135.2s | compute (GPU fwd+bwd)=469.5s
+2026-07-05 10:43:34,146 | INFO | Epoch 4: train_loss=0.1570 | val_loss=0.4697 | lr=5.20e-04 | time=613.9s
+2026-07-05 10:43:34,532 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 4
+2026-07-05 10:53:41,336 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=134.1s | compute (GPU fwd+bwd)=469.3s
+2026-07-05 10:53:48,254 | INFO | Epoch 5: train_loss=0.1550 | val_loss=0.4870 | lr=5.20e-04 | time=612.6s
+2026-07-05 10:53:48,294 | INFO |   -> val_loss không cải thiện (1/8)
+2026-07-05 11:03:55,096 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=134.2s | compute (GPU fwd+bwd)=469.2s
+2026-07-05 11:04:01,847 | INFO | Epoch 6: train_loss=0.1530 | val_loss=0.5018 | lr=5.20e-04 | time=612.5s
+2026-07-05 11:04:01,865 | INFO |   -> val_loss không cải thiện (2/8)
+2026-07-05 11:14:08,733 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=134.3s | compute (GPU fwd+bwd)=469.2s
+2026-07-05 11:14:15,574 | INFO | Epoch 7: train_loss=0.1520 | val_loss=0.4973 | lr=2.60e-04 | time=612.6s
+2026-07-05 11:14:15,591 | INFO |   -> val_loss không cải thiện (3/8)
+2026-07-05 11:14:16,807 | INFO | Loaded best checkpoint: epoch=4, val_loss=0.4697
+2026-07-05 11:14:18,507 | INFO | Best params: {'hidden_dim': 128, 'n_layers': 2, 'fanout': 10, 'lr': 0.0005203954857122879, 'weight_decay': 6.480974821682512e-05, 'dropout': 0.26196288664674583, 'batch_size': 512}
+2026-07-05 11:14:18,513 | INFO | Best val_loss (search, 8 epochs/trial): 0.4697
+2026-07-05 11:14:21,668 | INFO | Đã lưu optuna_kgat_history.png và optuna_kgat_param_importance.png
+2026-07-05 11:14:21,795 | INFO | Dùng best_params từ Optuna: {'hidden_dim': 128, 'n_layers': 2, 'fanout': 10, 'lr': 0.0005203954857122879, 'weight_decay': 6.480974821682512e-05, 'dropout': 0.26196288664674583, 'batch_size': 512}
+2026-07-05 11:14:22,659 | INFO | Không tìm thấy checkpoint cũ, train từ epoch 0
+2026-07-05 11:24:29,183 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=134.8s | compute (GPU fwd+bwd)=469.4s
+2026-07-05 11:24:36,158 | INFO | Epoch 0: train_loss=0.2343 | val_loss=0.5135 | lr=5.20e-04 | time=613.5s
+2026-07-05 11:24:36,417 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 0
+2026-07-05 11:34:43,443 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=135.0s | compute (GPU fwd+bwd)=469.0s
+2026-07-05 11:34:50,511 | INFO | Epoch 1: train_loss=0.1793 | val_loss=0.4909 | lr=5.20e-04 | time=613.3s
+2026-07-05 11:34:50,869 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 1
+2026-07-05 11:45:01,483 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.0s | compute (GPU fwd+bwd)=470.1s
+2026-07-05 11:45:08,482 | INFO | Epoch 2: train_loss=0.1641 | val_loss=0.4766 | lr=5.20e-04 | time=616.5s
+2026-07-05 11:45:08,841 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 2
+2026-07-05 11:55:17,514 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=135.2s | compute (GPU fwd+bwd)=470.0s
+2026-07-05 11:55:24,458 | INFO | Epoch 3: train_loss=0.1599 | val_loss=0.4883 | lr=5.20e-04 | time=614.5s
+2026-07-05 11:55:24,459 | INFO |   -> val_loss không cải thiện (1/5)
+2026-07-05 12:05:32,808 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=135.1s | compute (GPU fwd+bwd)=469.8s
+2026-07-05 12:05:39,680 | INFO | Epoch 4: train_loss=0.1574 | val_loss=0.4941 | lr=5.20e-04 | time=614.1s
+2026-07-05 12:05:39,682 | INFO |   -> val_loss không cải thiện (2/5)
+2026-07-05 12:15:46,373 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=133.9s | compute (GPU fwd+bwd)=469.3s
+2026-07-05 12:15:53,427 | INFO | Epoch 5: train_loss=0.1555 | val_loss=0.4975 | lr=2.60e-04 | time=612.7s
+2026-07-05 12:15:53,429 | INFO |   -> val_loss không cải thiện (3/5)
+2026-07-05 12:26:13,788 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=142.4s | compute (GPU fwd+bwd)=474.3s
+2026-07-05 12:26:20,869 | INFO | Epoch 6: train_loss=0.1481 | val_loss=0.4701 | lr=2.60e-04 | time=626.4s
+2026-07-05 12:26:21,235 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 6
+2026-07-05 12:36:31,576 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=136.4s | compute (GPU fwd+bwd)=470.4s
+2026-07-05 12:36:38,479 | INFO | Epoch 7: train_loss=0.1473 | val_loss=0.4835 | lr=2.60e-04 | time=616.2s
+2026-07-05 12:36:38,480 | INFO |   -> val_loss không cải thiện (1/5)
+2026-07-05 12:46:48,142 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=135.4s | compute (GPU fwd+bwd)=470.8s
+2026-07-05 12:46:55,098 | INFO | Epoch 8: train_loss=0.1468 | val_loss=0.4807 | lr=2.60e-04 | time=615.5s
+2026-07-05 12:46:55,099 | INFO |   -> val_loss không cải thiện (2/5)
+2026-07-05 12:57:13,999 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=141.7s | compute (GPU fwd+bwd)=473.5s
+2026-07-05 12:57:20,763 | INFO | Epoch 9: train_loss=0.1462 | val_loss=0.5018 | lr=1.30e-04 | time=624.5s
+2026-07-05 12:57:20,765 | INFO |   -> val_loss không cải thiện (3/5)
+2026-07-05 13:07:32,214 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=136.9s | compute (GPU fwd+bwd)=471.0s
+2026-07-05 13:07:38,936 | INFO | Epoch 10: train_loss=0.1432 | val_loss=0.4694 | lr=1.30e-04 | time=617.0s
+2026-07-05 13:07:39,289 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 10
+2026-07-05 13:17:42,601 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=132.0s | compute (GPU fwd+bwd)=468.0s
+2026-07-05 13:17:49,545 | INFO | Epoch 11: train_loss=0.1421 | val_loss=0.4838 | lr=1.30e-04 | time=609.3s
+2026-07-05 13:17:49,546 | INFO |   -> val_loss không cải thiện (1/5)
+2026-07-05 13:27:58,032 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=134.9s | compute (GPU fwd+bwd)=470.2s
+2026-07-05 13:28:05,133 | INFO | Epoch 12: train_loss=0.1420 | val_loss=0.4590 | lr=1.30e-04 | time=614.6s
+2026-07-05 13:28:05,478 | INFO |   -> val_loss cải thiện, lưu best checkpoint tại epoch 12
+2026-07-05 13:38:13,394 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=134.8s | compute (GPU fwd+bwd)=469.8s
+2026-07-05 13:38:20,052 | INFO | Epoch 13: train_loss=0.1420 | val_loss=0.4648 | lr=1.30e-04 | time=613.6s
+2026-07-05 13:38:20,053 | INFO |   -> val_loss không cải thiện (1/5)
+2026-07-05 13:48:25,103 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=133.1s | compute (GPU fwd+bwd)=468.6s
+2026-07-05 13:48:31,873 | INFO | Epoch 14: train_loss=0.1420 | val_loss=0.4811 | lr=1.30e-04 | time=610.8s
+2026-07-05 13:48:31,874 | INFO |   -> val_loss không cải thiện (2/5)
+2026-07-05 13:58:36,544 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=132.6s | compute (GPU fwd+bwd)=468.7s
+2026-07-05 13:58:43,314 | INFO | Epoch 15: train_loss=0.1421 | val_loss=0.4748 | lr=6.50e-05 | time=610.4s
+2026-07-05 13:58:43,316 | INFO |   -> val_loss không cải thiện (3/5)
+2026-07-05 14:08:55,601 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=137.2s | compute (GPU fwd+bwd)=471.6s
+2026-07-05 14:09:02,801 | INFO | Epoch 16: train_loss=0.1394 | val_loss=0.4739 | lr=6.50e-05 | time=618.5s
+2026-07-05 14:09:02,802 | INFO |   -> val_loss không cải thiện (4/5)
+2026-07-05 14:19:09,247 | INFO |   [Chẩn đoán tốc độ] fetch (CPU sample)=133.8s | compute (GPU fwd+bwd)=469.3s
+2026-07-05 14:19:16,102 | INFO | Epoch 17: train_loss=0.1393 | val_loss=0.4718 | lr=6.50e-05 | time=612.3s
+2026-07-05 14:19:16,104 | INFO |   -> val_loss không cải thiện (5/5)
+2026-07-05 14:19:17,094 | INFO | EARLY STOPPING tại epoch 17 (val_loss không cải thiện sau 5 epoch)
+2026-07-05 14:19:17,246 | INFO | Loaded best checkpoint: epoch=12, val_loss=0.4590
+2026-07-05 14:19:24,877 | INFO | TEST RESULT: Recall@12=0.0122 | NDCG@12=0.0080 | n_eval_users=17132
+2026-07-05 14:19:34,680 | INFO | Đã build full_history cho 250010 user (loại trừ negative trong LOO-99)
+2026-07-05 14:19:34,868 | INFO | ============================================================
+2026-07-05 14:19:34,869 | INFO | ĐÁNH GIÁ CUỐI CÙNG TRÊN TOÀN BỘ TEST SET (2 PROTOCOL)
+2026-07-05 14:19:34,870 | INFO | ============================================================
+2026-07-05 14:19:34,897 | INFO | LOO-99: sampling negatives cho 54058 dòng test...
+2026-07-05 14:19:37,920 | INFO | [Full-Catalog] Recall@12=1.22% | Hit@12=1.22% | NDCG@12=0.80% | N=54058
+2026-07-05 14:19:37,921 | INFO | [LOO-99]       Recall@12=52.14% | Hit@12=52.14% | NDCG@12=28.05% | N=54058
+2026-07-05 14:19:38,008 | INFO | Đã lưu bảng so sánh: comparison_full_vs_loo99_kgat.csv
+2026-07-05 14:19:38,571 | INFO | Đã lưu biểu đồ so sánh: comparison_full_vs_loo99_kgat.png

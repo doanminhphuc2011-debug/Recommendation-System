@@ -1,0 +1,278 @@
+[2026-07-03 23:11:35] [INFO] Loading data from /kaggle/input/datasets/quockynguyen/data-clean...
+[2026-07-03 23:11:35] [INFO] Loaded test_split.parquet
+[2026-07-03 23:11:35] [INFO] Loaded val_split.parquet
+[2026-07-03 23:11:37] [INFO] Loaded train_split.parquet
+[2026-07-03 23:11:37] [SUCCESS] All data splits loaded successfully.
+[2026-07-03 23:11:42] [INFO] Determined total users: 253371, total items: 26745
+[2026-07-03 23:11:42] [INFO] Initializing HMDataset for training and validation...
+[2026-07-03 23:11:42] [INFO] Setting up User History map (Train)...
+[2026-07-03 23:11:46] [INFO] User History map setup completed in 4.60s
+[2026-07-03 23:11:46] [INFO] Setting up User History map (Eval)...
+[2026-07-03 23:11:47] [INFO] User History map setup completed in 0.32s
+[2026-07-03 23:11:47] [INFO] HMDataset initialized.
+[2026-07-03 23:11:47] [INFO] Initializing DataLoaders...
+[2026-07-03 23:11:49] [SUCCESS] DataLoaders ready! Batch size: 16384
+[2026-07-03 23:11:56] [INFO] Building Bipartite Graph Matrix...
+[2026-07-03 23:11:57] [INFO] Sparse adjacency matrix: dùng định dạng CSR
+[2026-07-03 23:11:57] [SUCCESS] Graph Matrix built successfully. Shape: torch.Size([280116, 280116])
+================================================================================
+[2026-07-03 23:11:57] [INFO] STARTING OPTUNA HYPERPARAMETER SEARCH
+================================================================================
+[2026-07-03 23:12:06] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-03 23:12:49] [INFO] Epoch 01 | LR: 0.001591 | Loss: 0.6157 | Recall@12: 1.18% | NDCG@12: 0.53%
+[2026-07-03 23:13:30] [INFO] Epoch 02 | LR: 0.001591 | Loss: 0.3564 | Recall@12: 1.19% | NDCG@12: 0.58%
+[2026-07-03 23:14:12] [INFO] Epoch 03 | LR: 0.001591 | Loss: 0.3103 | Recall@12: 1.37% | NDCG@12: 0.64%
+[2026-07-03 23:14:53] [INFO] Epoch 04 | LR: 0.001591 | Loss: 0.2628 | Recall@12: 1.49% | NDCG@12: 0.68%
+[2026-07-03 23:15:35] [INFO] Epoch 05 | LR: 0.001591 | Loss: 0.2195 | Recall@12: 1.53% | NDCG@12: 0.71%
+[2026-07-03 23:16:16] [INFO] Epoch 06 | LR: 0.001591 | Loss: 0.1903 | Recall@12: 1.66% | NDCG@12: 0.77%
+[2026-07-03 23:16:57] [INFO] Epoch 07 | LR: 0.001591 | Loss: 0.1698 | Recall@12: 1.76% | NDCG@12: 0.83%
+[2026-07-03 23:17:39] [INFO] Epoch 08 | LR: 0.001591 | Loss: 0.1538 | Recall@12: 1.86% | NDCG@12: 0.87%
+[2026-07-03 23:18:20] [INFO] Epoch 09 | LR: 0.001591 | Loss: 0.1410 | Recall@12: 1.94% | NDCG@12: 0.91%
+[2026-07-03 23:19:00] [INFO] Epoch 10 | LR: 0.001591 | Loss: 0.1306 | Recall@12: 2.01% | NDCG@12: 0.94%
+[2026-07-03 23:19:41] [INFO] Epoch 11 | LR: 0.001591 | Loss: 0.1214 | Recall@12: 2.09% | NDCG@12: 0.97%
+[2026-07-03 23:20:21] [INFO] Epoch 12 | LR: 0.001591 | Loss: 0.1130 | Recall@12: 2.10% | NDCG@12: 0.98%
+[2026-07-03 23:21:02] [INFO] Epoch 13 | LR: 0.001591 | Loss: 0.1057 | Recall@12: 2.18% | NDCG@12: 1.02%
+[2026-07-03 23:21:42] [INFO] Epoch 14 | LR: 0.001591 | Loss: 0.0997 | Recall@12: 2.22% | NDCG@12: 1.05%
+[2026-07-03 23:22:23] [INFO] Epoch 15 | LR: 0.001591 | Loss: 0.0937 | Recall@12: 2.26% | NDCG@12: 1.07%
+[2026-07-03 23:22:24] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-03 23:23:11] [INFO] Epoch 01 | LR: 0.008162 | Loss: 0.4432 | Recall@12: 1.46% | NDCG@12: 0.69%
+[2026-07-03 23:23:54] [INFO] Epoch 02 | LR: 0.008162 | Loss: 0.2099 | Recall@12: 1.88% | NDCG@12: 0.88%
+[2026-07-03 23:24:38] [INFO] Epoch 03 | LR: 0.008162 | Loss: 0.1382 | Recall@12: 2.17% | NDCG@12: 1.02%
+[2026-07-03 23:25:21] [INFO] Epoch 04 | LR: 0.008162 | Loss: 0.1052 | Recall@12: 2.36% | NDCG@12: 1.11%
+[2026-07-03 23:26:04] [INFO] Epoch 05 | LR: 0.008162 | Loss: 0.0843 | Recall@12: 2.51% | NDCG@12: 1.20%
+[2026-07-03 23:26:48] [INFO] Epoch 06 | LR: 0.008162 | Loss: 0.0699 | Recall@12: 2.58% | NDCG@12: 1.25%
+[2026-07-03 23:27:30] [INFO] Epoch 07 | LR: 0.008162 | Loss: 0.0589 | Recall@12: 2.67% | NDCG@12: 1.31%
+[2026-07-03 23:28:13] [INFO] Epoch 08 | LR: 0.008162 | Loss: 0.0511 | Recall@12: 2.80% | NDCG@12: 1.36%
+[2026-07-03 23:28:57] [INFO] Epoch 09 | LR: 0.008162 | Loss: 0.0445 | Recall@12: 2.93% | NDCG@12: 1.44%
+[2026-07-03 23:29:40] [INFO] Epoch 10 | LR: 0.008162 | Loss: 0.0399 | Recall@12: 2.97% | NDCG@12: 1.47%
+[2026-07-03 23:30:23] [INFO] Epoch 11 | LR: 0.008162 | Loss: 0.0361 | Recall@12: 3.04% | NDCG@12: 1.49%
+[2026-07-03 23:31:06] [INFO] Epoch 12 | LR: 0.008162 | Loss: 0.0327 | Recall@12: 3.11% | NDCG@12: 1.53%
+[2026-07-03 23:31:50] [INFO] Epoch 13 | LR: 0.008162 | Loss: 0.0303 | Recall@12: 3.15% | NDCG@12: 1.56%
+[2026-07-03 23:32:33] [INFO] Epoch 14 | LR: 0.008162 | Loss: 0.0285 | Recall@12: 3.15% | NDCG@12: 1.56%
+[2026-07-03 23:33:16] [INFO] Epoch 15 | LR: 0.008162 | Loss: 0.0266 | Recall@12: 3.17% | NDCG@12: 1.58%
+[2026-07-03 23:33:18] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-03 23:34:04] [INFO] Epoch 01 | LR: 0.000811 | Loss: 0.6490 | Recall@12: 1.13% | NDCG@12: 0.53%
+[2026-07-03 23:34:47] [INFO] Epoch 02 | LR: 0.000811 | Loss: 0.3883 | Recall@12: 1.11% | NDCG@12: 0.54%
+[2026-07-03 23:35:30] [INFO] Epoch 03 | LR: 0.000811 | Loss: 0.3344 | Recall@12: 1.20% | NDCG@12: 0.59%
+[2026-07-03 23:36:13] [INFO] Epoch 04 | LR: 0.000811 | Loss: 0.3031 | Recall@12: 1.36% | NDCG@12: 0.64%
+[2026-07-03 23:36:56] [INFO] Epoch 05 | LR: 0.000811 | Loss: 0.2669 | Recall@12: 1.46% | NDCG@12: 0.67%
+[2026-07-03 23:37:39] [INFO] Epoch 06 | LR: 0.000811 | Loss: 0.2348 | Recall@12: 1.52% | NDCG@12: 0.70%
+[2026-07-03 23:38:22] [INFO] Epoch 07 | LR: 0.000811 | Loss: 0.2105 | Recall@12: 1.58% | NDCG@12: 0.74%
+[2026-07-03 23:39:05] [INFO] Epoch 08 | LR: 0.000811 | Loss: 0.1925 | Recall@12: 1.66% | NDCG@12: 0.78%
+[2026-07-03 23:39:48] [INFO] Epoch 09 | LR: 0.000811 | Loss: 0.1781 | Recall@12: 1.73% | NDCG@12: 0.81%
+[2026-07-03 23:40:31] [INFO] Epoch 10 | LR: 0.000811 | Loss: 0.1663 | Recall@12: 1.80% | NDCG@12: 0.85%
+[2026-07-03 23:41:14] [INFO] Epoch 11 | LR: 0.000811 | Loss: 0.1564 | Recall@12: 1.85% | NDCG@12: 0.87%
+[2026-07-03 23:41:57] [INFO] Epoch 12 | LR: 0.000811 | Loss: 0.1475 | Recall@12: 1.92% | NDCG@12: 0.90%
+[2026-07-03 23:42:41] [INFO] Epoch 13 | LR: 0.000811 | Loss: 0.1398 | Recall@12: 1.96% | NDCG@12: 0.92%
+[2026-07-03 23:43:24] [INFO] Epoch 14 | LR: 0.000811 | Loss: 0.1324 | Recall@12: 2.03% | NDCG@12: 0.95%
+[2026-07-03 23:44:08] [INFO] Epoch 15 | LR: 0.000811 | Loss: 0.1258 | Recall@12: 2.04% | NDCG@12: 0.96%
+[2026-07-03 23:44:10] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-03 23:45:11] [INFO] Epoch 01 | LR: 0.001036 | Loss: 0.5210 | Recall@12: 1.12% | NDCG@12: 0.54%
+[2026-07-03 23:46:07] [INFO] Epoch 02 | LR: 0.001036 | Loss: 0.3557 | Recall@12: 1.08% | NDCG@12: 0.54%
+[2026-07-03 23:47:03] [INFO] Epoch 03 | LR: 0.001036 | Loss: 0.3264 | Recall@12: 1.22% | NDCG@12: 0.59%
+[2026-07-03 23:47:59] [INFO] Epoch 04 | LR: 0.001036 | Loss: 0.2879 | Recall@12: 1.35% | NDCG@12: 0.63%
+[2026-07-03 23:48:54] [INFO] Epoch 05 | LR: 0.001036 | Loss: 0.2523 | Recall@12: 1.33% | NDCG@12: 0.62%
+[2026-07-03 23:49:50] [INFO] Epoch 06 | LR: 0.001036 | Loss: 0.2278 | Recall@12: 1.41% | NDCG@12: 0.65%
+[2026-07-03 23:50:46] [INFO] Epoch 07 | LR: 0.001036 | Loss: 0.2092 | Recall@12: 1.42% | NDCG@12: 0.66%
+[2026-07-03 23:51:42] [INFO] Epoch 08 | LR: 0.001036 | Loss: 0.1956 | Recall@12: 1.46% | NDCG@12: 0.69%
+[2026-07-03 23:52:37] [INFO] Epoch 09 | LR: 0.001036 | Loss: 0.1841 | Recall@12: 1.54% | NDCG@12: 0.72%
+[2026-07-03 23:53:33] [INFO] Epoch 10 | LR: 0.001036 | Loss: 0.1738 | Recall@12: 1.62% | NDCG@12: 0.76%
+[2026-07-03 23:54:29] [INFO] Epoch 11 | LR: 0.001036 | Loss: 0.1646 | Recall@12: 1.70% | NDCG@12: 0.80%
+[2026-07-03 23:55:25] [INFO] Epoch 12 | LR: 0.001036 | Loss: 0.1561 | Recall@12: 1.74% | NDCG@12: 0.82%
+[2026-07-03 23:56:21] [INFO] Epoch 13 | LR: 0.001036 | Loss: 0.1479 | Recall@12: 1.84% | NDCG@12: 0.85%
+[2026-07-03 23:57:17] [INFO] Epoch 14 | LR: 0.001036 | Loss: 0.1411 | Recall@12: 1.87% | NDCG@12: 0.88%
+[2026-07-03 23:58:12] [INFO] Epoch 15 | LR: 0.001036 | Loss: 0.1344 | Recall@12: 1.94% | NDCG@12: 0.90%
+[2026-07-03 23:58:14] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-03 23:59:03] [INFO] Epoch 01 | LR: 0.000239 | Loss: 0.6913 | Recall@12: 0.45% | NDCG@12: 0.22%
+[2026-07-03 23:59:48] [INFO] Epoch 02 | LR: 0.000239 | Loss: 0.6688 | Recall@12: 1.11% | NDCG@12: 0.52%
+[2026-07-04 00:00:32] [INFO] Epoch 03 | LR: 0.000239 | Loss: 0.5335 | Recall@12: 1.17% | NDCG@12: 0.54%
+[2026-07-04 00:01:16] [INFO] Epoch 04 | LR: 0.000239 | Loss: 0.4204 | Recall@12: 1.16% | NDCG@12: 0.54%
+[2026-07-04 00:02:01] [INFO] Epoch 05 | LR: 0.000239 | Loss: 0.3863 | Recall@12: 1.17% | NDCG@12: 0.55%
+[2026-07-04 00:02:45] [INFO] Epoch 06 | LR: 0.000239 | Loss: 0.3759 | Recall@12: 1.18% | NDCG@12: 0.55%
+[2026-07-04 00:03:30] [INFO] Epoch 07 | LR: 0.000239 | Loss: 0.3710 | Recall@12: 1.13% | NDCG@12: 0.55%
+[2026-07-04 00:04:16] [INFO] Epoch 08 | LR: 0.000239 | Loss: 0.3665 | Recall@12: 1.10% | NDCG@12: 0.54%
+[2026-07-04 00:04:59] [INFO] Epoch 09 | LR: 0.000119 | Loss: 0.3647 | Recall@12: 1.07% | NDCG@12: 0.53%
+[2026-07-04 00:04:59] [WARNING] Early stopping at Epoch 9
+[2026-07-04 00:05:00] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:05:44] [INFO] Epoch 01 | LR: 0.002574 | Loss: 0.4907 | Recall@12: 1.10% | NDCG@12: 0.54%
+[2026-07-04 00:06:22] [INFO] Epoch 02 | LR: 0.002574 | Loss: 0.3209 | Recall@12: 1.34% | NDCG@12: 0.61%
+[2026-07-04 00:07:01] [INFO] Epoch 03 | LR: 0.002574 | Loss: 0.2649 | Recall@12: 1.43% | NDCG@12: 0.66%
+[2026-07-04 00:07:40] [INFO] Epoch 04 | LR: 0.002574 | Loss: 0.2284 | Recall@12: 1.54% | NDCG@12: 0.72%
+[2026-07-04 00:08:18] [INFO] Epoch 05 | LR: 0.002574 | Loss: 0.2050 | Recall@12: 1.65% | NDCG@12: 0.77%
+[2026-07-04 00:08:57] [INFO] Epoch 06 | LR: 0.002574 | Loss: 0.1890 | Recall@12: 1.73% | NDCG@12: 0.82%
+[2026-07-04 00:09:36] [INFO] Epoch 07 | LR: 0.002574 | Loss: 0.1762 | Recall@12: 1.81% | NDCG@12: 0.86%
+[2026-07-04 00:10:18] [INFO] Epoch 08 | LR: 0.002574 | Loss: 0.1658 | Recall@12: 1.89% | NDCG@12: 0.89%
+[2026-07-04 00:10:59] [INFO] Epoch 09 | LR: 0.002574 | Loss: 0.1570 | Recall@12: 1.96% | NDCG@12: 0.93%
+[2026-07-04 00:11:40] [INFO] Epoch 10 | LR: 0.002574 | Loss: 0.1489 | Recall@12: 2.02% | NDCG@12: 0.94%
+[2026-07-04 00:12:22] [INFO] Epoch 11 | LR: 0.002574 | Loss: 0.1422 | Recall@12: 2.05% | NDCG@12: 0.95%
+[2026-07-04 00:13:04] [INFO] Epoch 12 | LR: 0.002574 | Loss: 0.1360 | Recall@12: 2.10% | NDCG@12: 0.97%
+[2026-07-04 00:13:44] [INFO] Epoch 13 | LR: 0.002574 | Loss: 0.1302 | Recall@12: 2.08% | NDCG@12: 0.97%
+[2026-07-04 00:13:45] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:14:35] [INFO] Epoch 01 | LR: 0.008174 | Loss: 0.3582 | Recall@12: 1.73% | NDCG@12: 0.83%
+[2026-07-04 00:15:18] [INFO] Epoch 02 | LR: 0.008174 | Loss: 0.1567 | Recall@12: 2.19% | NDCG@12: 1.03%
+[2026-07-04 00:16:01] [INFO] Epoch 03 | LR: 0.008174 | Loss: 0.1068 | Recall@12: 2.41% | NDCG@12: 1.15%
+[2026-07-04 00:16:44] [INFO] Epoch 04 | LR: 0.008174 | Loss: 0.0814 | Recall@12: 2.60% | NDCG@12: 1.25%
+[2026-07-04 00:17:28] [INFO] Epoch 05 | LR: 0.008174 | Loss: 0.0659 | Recall@12: 2.71% | NDCG@12: 1.34%
+[2026-07-04 00:18:12] [INFO] Epoch 06 | LR: 0.008174 | Loss: 0.0550 | Recall@12: 2.83% | NDCG@12: 1.41%
+[2026-07-04 00:18:57] [INFO] Epoch 07 | LR: 0.008174 | Loss: 0.0477 | Recall@12: 2.94% | NDCG@12: 1.44%
+[2026-07-04 00:19:40] [INFO] Epoch 08 | LR: 0.008174 | Loss: 0.0426 | Recall@12: 3.04% | NDCG@12: 1.49%
+[2026-07-04 00:20:24] [INFO] Epoch 09 | LR: 0.008174 | Loss: 0.0388 | Recall@12: 3.07% | NDCG@12: 1.52%
+[2026-07-04 00:21:09] [INFO] Epoch 10 | LR: 0.008174 | Loss: 0.0357 | Recall@12: 3.23% | NDCG@12: 1.60%
+[2026-07-04 00:21:52] [INFO] Epoch 11 | LR: 0.008174 | Loss: 0.0334 | Recall@12: 3.28% | NDCG@12: 1.62%
+[2026-07-04 00:22:36] [INFO] Epoch 12 | LR: 0.008174 | Loss: 0.0317 | Recall@12: 3.31% | NDCG@12: 1.64%
+[2026-07-04 00:23:20] [INFO] Epoch 13 | LR: 0.008174 | Loss: 0.0303 | Recall@12: 3.37% | NDCG@12: 1.66%
+[2026-07-04 00:24:04] [INFO] Epoch 14 | LR: 0.008174 | Loss: 0.0289 | Recall@12: 3.35% | NDCG@12: 1.66%
+[2026-07-04 00:24:47] [INFO] Epoch 15 | LR: 0.008174 | Loss: 0.0277 | Recall@12: 3.44% | NDCG@12: 1.70%
+[2026-07-04 00:24:49] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:25:41] [INFO] Epoch 01 | LR: 0.001418 | Loss: 0.6750 | Recall@12: 1.17% | NDCG@12: 0.53%
+[2026-07-04 00:26:28] [INFO] Epoch 02 | LR: 0.001418 | Loss: 0.4479 | Recall@12: 1.15% | NDCG@12: 0.54%
+[2026-07-04 00:27:14] [INFO] Epoch 03 | LR: 0.001418 | Loss: 0.3679 | Recall@12: 1.12% | NDCG@12: 0.54%
+[2026-07-04 00:27:14] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:28:07] [INFO] Epoch 01 | LR: 0.000523 | Loss: 0.6643 | Recall@12: 1.10% | NDCG@12: 0.53%
+[2026-07-04 00:28:52] [INFO] Epoch 02 | LR: 0.000523 | Loss: 0.4333 | Recall@12: 1.11% | NDCG@12: 0.53%
+[2026-07-04 00:29:35] [INFO] Epoch 03 | LR: 0.000523 | Loss: 0.3694 | Recall@12: 1.07% | NDCG@12: 0.53%
+[2026-07-04 00:29:36] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:30:29] [INFO] Epoch 01 | LR: 0.000176 | Loss: 0.6925 | Recall@12: 0.05% | NDCG@12: 0.02%
+[2026-07-04 00:31:14] [INFO] Epoch 02 | LR: 0.000176 | Loss: 0.6923 | Recall@12: 0.07% | NDCG@12: 0.03%
+[2026-07-04 00:32:00] [INFO] Epoch 03 | LR: 0.000176 | Loss: 0.6921 | Recall@12: 0.09% | NDCG@12: 0.04%
+[2026-07-04 00:32:00] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:32:52] [INFO] Epoch 01 | LR: 0.009612 | Loss: 0.3849 | Recall@12: 1.28% | NDCG@12: 0.59%
+[2026-07-04 00:33:37] [INFO] Epoch 02 | LR: 0.009612 | Loss: 0.2377 | Recall@12: 1.54% | NDCG@12: 0.71%
+[2026-07-04 00:34:22] [INFO] Epoch 03 | LR: 0.009612 | Loss: 0.1822 | Recall@12: 1.84% | NDCG@12: 0.87%
+[2026-07-04 00:35:07] [INFO] Epoch 04 | LR: 0.009612 | Loss: 0.1525 | Recall@12: 2.00% | NDCG@12: 0.93%
+[2026-07-04 00:35:51] [INFO] Epoch 05 | LR: 0.009612 | Loss: 0.1337 | Recall@12: 2.09% | NDCG@12: 0.97%
+[2026-07-04 00:36:35] [INFO] Epoch 06 | LR: 0.009612 | Loss: 0.1219 | Recall@12: 2.11% | NDCG@12: 0.99%
+[2026-07-04 00:37:18] [INFO] Epoch 07 | LR: 0.009612 | Loss: 0.1123 | Recall@12: 2.08% | NDCG@12: 0.98%
+[2026-07-04 00:38:02] [INFO] Epoch 08 | LR: 0.009612 | Loss: 0.1041 | Recall@12: 2.15% | NDCG@12: 1.00%
+[2026-07-04 00:38:46] [INFO] Epoch 09 | LR: 0.009612 | Loss: 0.0970 | Recall@12: 2.21% | NDCG@12: 1.03%
+[2026-07-04 00:39:30] [INFO] Epoch 10 | LR: 0.009612 | Loss: 0.0907 | Recall@12: 2.25% | NDCG@12: 1.06%
+[2026-07-04 00:40:14] [INFO] Epoch 11 | LR: 0.009612 | Loss: 0.0850 | Recall@12: 2.30% | NDCG@12: 1.09%
+[2026-07-04 00:40:58] [INFO] Epoch 12 | LR: 0.009612 | Loss: 0.0803 | Recall@12: 2.37% | NDCG@12: 1.12%
+[2026-07-04 00:41:42] [INFO] Epoch 13 | LR: 0.009612 | Loss: 0.0757 | Recall@12: 2.39% | NDCG@12: 1.12%
+[2026-07-04 00:42:26] [INFO] Epoch 14 | LR: 0.009612 | Loss: 0.0722 | Recall@12: 2.44% | NDCG@12: 1.17%
+[2026-07-04 00:43:10] [INFO] Epoch 15 | LR: 0.009612 | Loss: 0.0686 | Recall@12: 2.46% | NDCG@12: 1.18%
+[2026-07-04 00:43:11] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:44:05] [INFO] Epoch 01 | LR: 0.009297 | Loss: 0.4283 | Recall@12: 1.54% | NDCG@12: 0.73%
+[2026-07-04 00:44:50] [INFO] Epoch 02 | LR: 0.009297 | Loss: 0.1901 | Recall@12: 2.01% | NDCG@12: 0.94%
+[2026-07-04 00:45:36] [INFO] Epoch 03 | LR: 0.009297 | Loss: 0.1268 | Recall@12: 2.27% | NDCG@12: 1.06%
+[2026-07-04 00:46:22] [INFO] Epoch 04 | LR: 0.009297 | Loss: 0.0964 | Recall@12: 2.45% | NDCG@12: 1.17%
+[2026-07-04 00:47:07] [INFO] Epoch 05 | LR: 0.009297 | Loss: 0.0779 | Recall@12: 2.57% | NDCG@12: 1.24%
+[2026-07-04 00:47:52] [INFO] Epoch 06 | LR: 0.009297 | Loss: 0.0650 | Recall@12: 2.66% | NDCG@12: 1.29%
+[2026-07-04 00:48:38] [INFO] Epoch 07 | LR: 0.009297 | Loss: 0.0560 | Recall@12: 2.83% | NDCG@12: 1.37%
+[2026-07-04 00:49:22] [INFO] Epoch 08 | LR: 0.009297 | Loss: 0.0493 | Recall@12: 2.92% | NDCG@12: 1.44%
+[2026-07-04 00:50:06] [INFO] Epoch 09 | LR: 0.009297 | Loss: 0.0444 | Recall@12: 3.00% | NDCG@12: 1.48%
+[2026-07-04 00:50:51] [INFO] Epoch 10 | LR: 0.009297 | Loss: 0.0406 | Recall@12: 3.07% | NDCG@12: 1.53%
+[2026-07-04 00:51:35] [INFO] Epoch 11 | LR: 0.009297 | Loss: 0.0375 | Recall@12: 3.14% | NDCG@12: 1.55%
+[2026-07-04 00:52:21] [INFO] Epoch 12 | LR: 0.009297 | Loss: 0.0349 | Recall@12: 3.20% | NDCG@12: 1.60%
+[2026-07-04 00:53:05] [INFO] Epoch 13 | LR: 0.009297 | Loss: 0.0330 | Recall@12: 3.23% | NDCG@12: 1.61%
+[2026-07-04 00:53:50] [INFO] Epoch 14 | LR: 0.009297 | Loss: 0.0314 | Recall@12: 3.32% | NDCG@12: 1.66%
+[2026-07-04 00:54:35] [INFO] Epoch 15 | LR: 0.009297 | Loss: 0.0302 | Recall@12: 3.37% | NDCG@12: 1.67%
+[2026-07-04 00:54:37] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:55:25] [INFO] Epoch 01 | LR: 0.004298 | Loss: 0.4980 | Recall@12: 1.14% | NDCG@12: 0.55%
+[2026-07-04 00:56:11] [INFO] Epoch 02 | LR: 0.004298 | Loss: 0.3248 | Recall@12: 1.32% | NDCG@12: 0.62%
+[2026-07-04 00:56:57] [INFO] Epoch 03 | LR: 0.004298 | Loss: 0.2511 | Recall@12: 1.46% | NDCG@12: 0.66%
+[2026-07-04 00:56:57] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 00:57:42] [INFO] Epoch 01 | LR: 0.004585 | Loss: 0.4431 | Recall@12: 1.47% | NDCG@12: 0.67%
+[2026-07-04 00:58:26] [INFO] Epoch 02 | LR: 0.004585 | Loss: 0.2344 | Recall@12: 1.75% | NDCG@12: 0.82%
+[2026-07-04 00:59:09] [INFO] Epoch 03 | LR: 0.004585 | Loss: 0.1622 | Recall@12: 2.00% | NDCG@12: 0.95%
+[2026-07-04 00:59:52] [INFO] Epoch 04 | LR: 0.004585 | Loss: 0.1290 | Recall@12: 2.20% | NDCG@12: 1.04%
+[2026-07-04 01:00:35] [INFO] Epoch 05 | LR: 0.004585 | Loss: 0.1078 | Recall@12: 2.32% | NDCG@12: 1.11%
+[2026-07-04 01:01:17] [INFO] Epoch 06 | LR: 0.004585 | Loss: 0.0925 | Recall@12: 2.36% | NDCG@12: 1.12%
+[2026-07-04 01:01:59] [INFO] Epoch 07 | LR: 0.004585 | Loss: 0.0811 | Recall@12: 2.43% | NDCG@12: 1.17%
+[2026-07-04 01:02:41] [INFO] Epoch 08 | LR: 0.004585 | Loss: 0.0718 | Recall@12: 2.52% | NDCG@12: 1.22%
+[2026-07-04 01:03:24] [INFO] Epoch 09 | LR: 0.004585 | Loss: 0.0643 | Recall@12: 2.58% | NDCG@12: 1.25%
+[2026-07-04 01:04:07] [INFO] Epoch 10 | LR: 0.004585 | Loss: 0.0584 | Recall@12: 2.72% | NDCG@12: 1.31%
+[2026-07-04 01:04:49] [INFO] Epoch 11 | LR: 0.004585 | Loss: 0.0535 | Recall@12: 2.80% | NDCG@12: 1.34%
+[2026-07-04 01:05:32] [INFO] Epoch 12 | LR: 0.004585 | Loss: 0.0495 | Recall@12: 2.87% | NDCG@12: 1.38%
+[2026-07-04 01:06:14] [INFO] Epoch 13 | LR: 0.004585 | Loss: 0.0462 | Recall@12: 2.91% | NDCG@12: 1.41%
+[2026-07-04 01:06:58] [INFO] Epoch 14 | LR: 0.004585 | Loss: 0.0433 | Recall@12: 2.96% | NDCG@12: 1.45%
+[2026-07-04 01:07:40] [INFO] Epoch 15 | LR: 0.004585 | Loss: 0.0409 | Recall@12: 3.04% | NDCG@12: 1.49%
+[2026-07-04 01:07:42] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:08:29] [INFO] Epoch 01 | LR: 0.004880 | Loss: 0.5174 | Recall@12: 1.14% | NDCG@12: 0.56%
+[2026-07-04 01:09:14] [INFO] Epoch 02 | LR: 0.004880 | Loss: 0.2895 | Recall@12: 1.57% | NDCG@12: 0.72%
+[2026-07-04 01:09:59] [INFO] Epoch 03 | LR: 0.004880 | Loss: 0.2014 | Recall@12: 1.78% | NDCG@12: 0.83%
+[2026-07-04 01:09:59] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:10:42] [INFO] Epoch 01 | LR: 0.009811 | Loss: 0.3925 | Recall@12: 1.30% | NDCG@12: 0.59%
+[2026-07-04 01:11:25] [INFO] Epoch 02 | LR: 0.009811 | Loss: 0.2335 | Recall@12: 1.43% | NDCG@12: 0.66%
+[2026-07-04 01:12:05] [INFO] Epoch 03 | LR: 0.009811 | Loss: 0.1865 | Recall@12: 1.67% | NDCG@12: 0.78%
+[2026-07-04 01:12:06] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:12:55] [INFO] Epoch 01 | LR: 0.002662 | Loss: 0.6237 | Recall@12: 1.12% | NDCG@12: 0.54%
+[2026-07-04 01:13:40] [INFO] Epoch 02 | LR: 0.002662 | Loss: 0.3532 | Recall@12: 1.24% | NDCG@12: 0.59%
+[2026-07-04 01:14:25] [INFO] Epoch 03 | LR: 0.002662 | Loss: 0.3002 | Recall@12: 1.37% | NDCG@12: 0.64%
+[2026-07-04 01:14:26] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:15:11] [INFO] Epoch 01 | LR: 0.005676 | Loss: 0.4032 | Recall@12: 1.36% | NDCG@12: 0.64%
+[2026-07-04 01:15:57] [INFO] Epoch 02 | LR: 0.005676 | Loss: 0.2298 | Recall@12: 1.57% | NDCG@12: 0.73%
+[2026-07-04 01:16:42] [INFO] Epoch 03 | LR: 0.005676 | Loss: 0.1741 | Recall@12: 1.86% | NDCG@12: 0.86%
+[2026-07-04 01:16:42] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:17:34] [INFO] Epoch 01 | LR: 0.002957 | Loss: 0.6396 | Recall@12: 1.18% | NDCG@12: 0.55%
+[2026-07-04 01:18:22] [INFO] Epoch 02 | LR: 0.002957 | Loss: 0.3667 | Recall@12: 1.22% | NDCG@12: 0.59%
+[2026-07-04 01:19:11] [INFO] Epoch 03 | LR: 0.002957 | Loss: 0.3159 | Recall@12: 1.28% | NDCG@12: 0.60%
+[2026-07-04 01:19:11] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:19:55] [INFO] Epoch 01 | LR: 0.006444 | Loss: 0.4521 | Recall@12: 1.29% | NDCG@12: 0.61%
+[2026-07-04 01:20:40] [INFO] Epoch 02 | LR: 0.006444 | Loss: 0.2650 | Recall@12: 1.46% | NDCG@12: 0.68%
+[2026-07-04 01:21:23] [INFO] Epoch 03 | LR: 0.006444 | Loss: 0.2015 | Recall@12: 1.65% | NDCG@12: 0.77%
+[2026-07-04 01:21:23] [SUCCESS] Best params: {'embed_size': 128, 'num_layers': 2, 'lr': 0.008173672996009308, 'reg_weight': 0.00024322465506199879, 'batch_size': 16384}
+[2026-07-04 01:21:23] [SUCCESS] Best val NDCG@12 (search, 15 epochs/trial): 0.0170
+[2026-07-04 01:21:34] [INFO] Dùng best_params từ Optuna: {'embed_size': 128, 'num_layers': 2, 'lr': 0.008173672996009308, 'reg_weight': 0.00024322465506199879, 'batch_size': 16384}
+================================================================================
+[2026-07-04 01:21:35] [INFO] STARTING LIGHTGCN FINAL TRAINING (full epochs, best params)
+================================================================================
+[2026-07-04 01:21:35] [INFO] Starting training for LightGCN | Device: cuda
+[2026-07-04 01:22:21] [INFO] Epoch 01 | LR: 0.008174 | Loss: 0.3607 | Recall@12: 1.77% | NDCG@12: 0.83%
+[2026-07-04 01:23:07] [INFO] Epoch 02 | LR: 0.008174 | Loss: 0.1561 | Recall@12: 2.20% | NDCG@12: 1.06%
+[2026-07-04 01:23:51] [INFO] Epoch 03 | LR: 0.008174 | Loss: 0.1065 | Recall@12: 2.40% | NDCG@12: 1.16%
+[2026-07-04 01:24:35] [INFO] Epoch 04 | LR: 0.008174 | Loss: 0.0818 | Recall@12: 2.53% | NDCG@12: 1.23%
+[2026-07-04 01:25:18] [INFO] Epoch 05 | LR: 0.008174 | Loss: 0.0656 | Recall@12: 2.62% | NDCG@12: 1.31%
+[2026-07-04 01:26:02] [INFO] Epoch 06 | LR: 0.008174 | Loss: 0.0551 | Recall@12: 2.79% | NDCG@12: 1.38%
+[2026-07-04 01:26:45] [INFO] Epoch 07 | LR: 0.008174 | Loss: 0.0475 | Recall@12: 2.93% | NDCG@12: 1.46%
+[2026-07-04 01:27:29] [INFO] Epoch 08 | LR: 0.008174 | Loss: 0.0424 | Recall@12: 3.01% | NDCG@12: 1.49%
+[2026-07-04 01:28:14] [INFO] Epoch 09 | LR: 0.008174 | Loss: 0.0385 | Recall@12: 3.14% | NDCG@12: 1.55%
+[2026-07-04 01:28:58] [INFO] Epoch 10 | LR: 0.008174 | Loss: 0.0355 | Recall@12: 3.20% | NDCG@12: 1.59%
+[2026-07-04 01:29:41] [INFO] Epoch 11 | LR: 0.008174 | Loss: 0.0333 | Recall@12: 3.27% | NDCG@12: 1.62%
+[2026-07-04 01:30:25] [INFO] Epoch 12 | LR: 0.008174 | Loss: 0.0314 | Recall@12: 3.35% | NDCG@12: 1.65%
+[2026-07-04 01:31:07] [INFO] Epoch 13 | LR: 0.008174 | Loss: 0.0300 | Recall@12: 3.41% | NDCG@12: 1.68%
+[2026-07-04 01:31:50] [INFO] Epoch 14 | LR: 0.008174 | Loss: 0.0288 | Recall@12: 3.41% | NDCG@12: 1.68%
+[2026-07-04 01:32:34] [INFO] Epoch 15 | LR: 0.008174 | Loss: 0.0275 | Recall@12: 3.40% | NDCG@12: 1.67%
+[2026-07-04 01:33:15] [INFO] Epoch 16 | LR: 0.008174 | Loss: 0.0267 | Recall@12: 3.42% | NDCG@12: 1.70%
+[2026-07-04 01:33:59] [INFO] Epoch 17 | LR: 0.008174 | Loss: 0.0259 | Recall@12: 3.51% | NDCG@12: 1.73%
+[2026-07-04 01:34:43] [INFO] Epoch 18 | LR: 0.008174 | Loss: 0.0251 | Recall@12: 3.50% | NDCG@12: 1.73%
+[2026-07-04 01:35:25] [INFO] Epoch 19 | LR: 0.008174 | Loss: 0.0243 | Recall@12: 3.57% | NDCG@12: 1.77%
+[2026-07-04 01:36:09] [INFO] Epoch 20 | LR: 0.008174 | Loss: 0.0239 | Recall@12: 3.52% | NDCG@12: 1.74%
+[2026-07-04 01:36:54] [INFO] Epoch 21 | LR: 0.008174 | Loss: 0.0231 | Recall@12: 3.57% | NDCG@12: 1.76%
+[2026-07-04 01:37:36] [INFO] Epoch 22 | LR: 0.004087 | Loss: 0.0225 | Recall@12: 3.60% | NDCG@12: 1.77%
+[2026-07-04 01:38:21] [INFO] Epoch 23 | LR: 0.004087 | Loss: 0.0220 | Recall@12: 3.59% | NDCG@12: 1.78%
+[2026-07-04 01:39:05] [INFO] Epoch 24 | LR: 0.004087 | Loss: 0.0217 | Recall@12: 3.60% | NDCG@12: 1.77%
+[2026-07-04 01:39:48] [INFO] Epoch 25 | LR: 0.004087 | Loss: 0.0212 | Recall@12: 3.63% | NDCG@12: 1.80%
+[2026-07-04 01:40:33] [INFO] Epoch 26 | LR: 0.004087 | Loss: 0.0209 | Recall@12: 3.59% | NDCG@12: 1.78%
+[2026-07-04 01:41:16] [INFO] Epoch 27 | LR: 0.004087 | Loss: 0.0206 | Recall@12: 3.64% | NDCG@12: 1.80%
+[2026-07-04 01:41:59] [INFO] Epoch 28 | LR: 0.004087 | Loss: 0.0204 | Recall@12: 3.65% | NDCG@12: 1.81%
+[2026-07-04 01:42:43] [INFO] Epoch 29 | LR: 0.004087 | Loss: 0.0201 | Recall@12: 3.62% | NDCG@12: 1.80%
+[2026-07-04 01:43:25] [INFO] Epoch 30 | LR: 0.004087 | Loss: 0.0197 | Recall@12: 3.65% | NDCG@12: 1.81%
+[2026-07-04 01:44:08] [INFO] Epoch 31 | LR: 0.004087 | Loss: 0.0195 | Recall@12: 3.67% | NDCG@12: 1.82%
+[2026-07-04 01:44:51] [INFO] Epoch 32 | LR: 0.004087 | Loss: 0.0193 | Recall@12: 3.74% | NDCG@12: 1.84%
+[2026-07-04 01:45:33] [INFO] Epoch 33 | LR: 0.004087 | Loss: 0.0192 | Recall@12: 3.73% | NDCG@12: 1.85%
+[2026-07-04 01:46:16] [INFO] Epoch 34 | LR: 0.004087 | Loss: 0.0189 | Recall@12: 3.75% | NDCG@12: 1.85%
+[2026-07-04 01:46:58] [INFO] Epoch 35 | LR: 0.004087 | Loss: 0.0187 | Recall@12: 3.73% | NDCG@12: 1.83%
+[2026-07-04 01:47:39] [INFO] Epoch 36 | LR: 0.004087 | Loss: 0.0185 | Recall@12: 3.74% | NDCG@12: 1.84%
+[2026-07-04 01:48:22] [INFO] Epoch 37 | LR: 0.002043 | Loss: 0.0183 | Recall@12: 3.78% | NDCG@12: 1.86%
+[2026-07-04 01:49:03] [INFO] Epoch 38 | LR: 0.002043 | Loss: 0.0181 | Recall@12: 3.76% | NDCG@12: 1.86%
+[2026-07-04 01:49:45] [INFO] Epoch 39 | LR: 0.002043 | Loss: 0.0180 | Recall@12: 3.79% | NDCG@12: 1.87%
+[2026-07-04 01:50:27] [INFO] Epoch 40 | LR: 0.002043 | Loss: 0.0178 | Recall@12: 3.78% | NDCG@12: 1.86%
+[2026-07-04 01:51:08] [INFO] Epoch 41 | LR: 0.002043 | Loss: 0.0177 | Recall@12: 3.78% | NDCG@12: 1.87%
+[2026-07-04 01:51:49] [INFO] Epoch 42 | LR: 0.001022 | Loss: 0.0176 | Recall@12: 3.80% | NDCG@12: 1.88%
+[2026-07-04 01:52:31] [INFO] Epoch 43 | LR: 0.001022 | Loss: 0.0175 | Recall@12: 3.80% | NDCG@12: 1.87%
+[2026-07-04 01:53:12] [INFO] Epoch 44 | LR: 0.001022 | Loss: 0.0174 | Recall@12: 3.81% | NDCG@12: 1.87%
+[2026-07-04 01:53:53] [INFO] Epoch 45 | LR: 0.000511 | Loss: 0.0174 | Recall@12: 3.81% | NDCG@12: 1.87%
+[2026-07-04 01:54:35] [INFO] Epoch 46 | LR: 0.000511 | Loss: 0.0174 | Recall@12: 3.81% | NDCG@12: 1.87%
+[2026-07-04 01:55:16] [INFO] Epoch 47 | LR: 0.000255 | Loss: 0.0173 | Recall@12: 3.80% | NDCG@12: 1.87%
+[2026-07-04 01:55:16] [WARNING] Early stopping at Epoch 47
+[2026-07-04 01:55:17] [INFO] Learning curve saved to: lightgcn_final_chart.png
+[2026-07-04 01:55:22] [INFO] Loading test data split...
+[2026-07-04 01:55:22] [INFO] Setting up User History map (Eval)...
+[2026-07-04 01:55:22] [INFO] User History map setup completed in 0.22s
+[2026-07-04 01:55:22] [INFO] Starting final evaluation on Test Set (Top 12)... 
+================================================================================
+[2026-07-04 01:55:24] [INFO] FINAL TEST RESULTS (LIGHTGCN)
+[2026-07-04 01:55:24] [INFO] Test Recall@12: 2.88%
+[2026-07-04 01:55:24] [INFO] Test NDCG@12:  1.39%
+================================================================================
