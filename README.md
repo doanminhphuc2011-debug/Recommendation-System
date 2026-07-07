@@ -139,9 +139,9 @@ The following files are **not** pushed to Git (some exceed GitHub's 100MB limit,
 
 | File | Size | Where to get it |
 |------|------|------------------|
-| `best_NeuMF.pth` | 274MB | Not included — see recommendation below |
-| `best_LightGCN.pth` | 137MB | Not included — see recommendation below |
-| `kgat_ckpt_final_best.pt` | 141MB | Not included — see recommendation below |
+| `best_NeuMF.pth` | 274MB | [Google Drive](https://drive.google.com/file/d/14hWU_TISOxK3hyfA0NCo56SAayUGgbkO/view?usp=sharing) |
+| `best_LightGCN.pth` | 137MB | [Google Drive](https://drive.google.com/file/d/1326OA9X7JPrrcg5BWRKiGnK5asL6M18o/view?usp=sharing) |
+| `kgat_ckpt_final_best.pt` | 141MB | [Google Drive](https://drive.google.com/file/d/1Q4_pe9PboOxxvUZbLhJGKZ_IxqsjYl2h/view?usp=sharing) |
 | `*_processed.parquet` (articles/customers/transactions) | ~117MB total | Regenerated from section 2.9 of `notebooks/01_data_processing.ipynb`; raw data from the [Kaggle competition](https://www.kaggle.com/competitions/h-and-m-personalized-fashion-recommendations) |
 | `train_split.parquet` / `val_split.parquet` / `test_split.parquet` | 1.7–75MB | Regenerated from the "Train/Validation/Test Split" section at the end of `notebooks/01_data_processing.ipynb` — no need to commit, even though `train_split.parquet` (~75MB) is technically under GitHub's 100MB limit, since it's derived data, not source code |
 
